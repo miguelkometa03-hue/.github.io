@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.miguelkometa7.pastry_pro_apk.twa",
+        "sha256_cert_fingerprints": ["8D:BC:7B:D7:CF:DA:76:17:DA:D1:68:AF:E8:28:8D:89:28:D3:B5:EC:FC:86:7B:18:CC:13:D8:90:B8:EA:35:FA"]
+      }
+    }]
